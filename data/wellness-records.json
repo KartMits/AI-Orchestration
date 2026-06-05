@@ -1,0 +1,32 @@
+﻿[
+  {
+    "wellnessId": "W001",
+    "memberId": "M001",
+    "score": "Average",
+    "recordedAt": "2026-05-15"
+  },
+  {
+    "wellnessId": "W002",
+    "memberId": "M002",
+    "score": "Good",
+    "recordedAt": "2026-05-16"
+  },
+  {
+    "wellnessId": "W003",
+    "memberId": "M003",
+    "score": "Bad",
+    "recordedAt": "2026-05-13"
+  },
+  {
+    "wellnessId": "W004",
+    "memberId": "M004",
+    "score": "Good",
+    "recordedAt": "2026-05-18"
+  },
+  {
+    "wellnessId": "W005",
+    "memberId": "M005",
+    "score": "Average",
+    "recordedAt": "2026-05-10"
+  }
+]

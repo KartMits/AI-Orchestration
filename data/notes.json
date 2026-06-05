@@ -1,0 +1,32 @@
+﻿[
+  {
+    "noteId": "N001",
+    "memberId": "M001",
+    "createdAt": "2026-05-17",
+    "noteText": "Lives alone and recently missed two cardiology follow-ups. Daughter helps with groceries on weekends."
+  },
+  {
+    "noteId": "N002",
+    "memberId": "M002",
+    "createdAt": "2026-05-17",
+    "noteText": "Works full time, attends annual wellness visits, no recent care gaps reported."
+  },
+  {
+    "noteId": "N003",
+    "memberId": "M003",
+    "createdAt": "2026-05-18",
+    "noteText": "Uses home oxygen, has transportation barriers, and reported confusion about medication schedule."
+  },
+  {
+    "noteId": "N004",
+    "memberId": "M004",
+    "createdAt": "2026-05-19",
+    "noteText": "Recovering well from a sports injury. Has primary care follow-up scheduled."
+  },
+  {
+    "noteId": "N005",
+    "memberId": "M005",
+    "createdAt": "2026-05-20",
+    "noteText": "A1C trending up, missed nutrition counseling appointment, but spouse is engaged in care plan."
+  }
+]

@@ -1,0 +1,47 @@
+﻿[
+  {
+    "memberId": "M001",
+    "firstName": "Avery",
+    "lastName": "Patel",
+    "age": 72,
+    "gender": "F",
+    "zipCode": "60611",
+    "planType": "Medicare Advantage"
+  },
+  {
+    "memberId": "M002",
+    "firstName": "Marcus",
+    "lastName": "Johnson",
+    "age": 58,
+    "gender": "M",
+    "zipCode": "60619",
+    "planType": "Commercial"
+  },
+  {
+    "memberId": "M003",
+    "firstName": "Elena",
+    "lastName": "Garcia",
+    "age": 81,
+    "gender": "F",
+    "zipCode": "60625",
+    "planType": "Medicare Advantage"
+  },
+  {
+    "memberId": "M004",
+    "firstName": "Noah",
+    "lastName": "Kim",
+    "age": 43,
+    "gender": "M",
+    "zipCode": "60607",
+    "planType": "Commercial"
+  },
+  {
+    "memberId": "M005",
+    "firstName": "Priya",
+    "lastName": "Shah",
+    "age": 67,
+    "gender": "F",
+    "zipCode": "60647",
+    "planType": "Medicare Advantage"
+  }
+]

@@ -1,0 +1,19 @@
+﻿{
+    "name":  "simple-orchestration-layer",
+    "version":  "1.0.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "A small dependency-free orchestration layer for local workflows.",
+    "engines":  {
+                    "node":  "\u003e=24"
+                },
+    "scripts":  {
+                    "start":  "node src/example.js",
+                    "check":  "node --check src/orchestrator.js \u0026\u0026 node --check src/example.js \u0026\u0026 node --check src/risk-stratification-demo.js \u0026\u0026 node --check src/database.js \u0026\u0026 node --check src/risk-scoring.js \u0026\u0026 node --check src/server.js \u0026\u0026 node --check src/env.js \u0026\u0026 node --check src/spec-parser.js \u0026\u0026 node --check src/jira-client.js \u0026\u0026 node --check src/jira-stories.js \u0026\u0026 node --check src/create-jira-stories.js \u0026\u0026 node --check public/app.js \u0026\u0026 node --check test/orchestrator.test.js",
+                    "test":  "node --test",
+                    "demo:risk":  "node src/risk-stratification-demo.js",
+                    "app":  "node src/server.js",
+                    "jira:create-stories":  "node --use-system-ca src/create-jira-stories.js",
+                    "jira:preview":  "node src/create-jira-stories.js --dry-run"
+                }
+}

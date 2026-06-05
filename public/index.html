@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Risk Stratification Review</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <h1>Risk Review</h1>
+          <p>Synthetic member data</p>
+        </div>
+        <label class="search-label" for="member-search">Search members</label>
+        <input id="member-search" class="search-input" type="search" placeholder="Name, ID, ZIP">
+        <div id="member-list" class="member-list" aria-live="polite"></div>
+      </aside>
+
+      <main class="workspace">
+        <section id="profile-panel" class="profile-panel empty-state">
+          <h2>Select a member</h2>
+          <p>Choose a member to review demographics, admits, wellness records, notes, and AI risk stratification.</p>
+        </section>
+      </main>
+    </div>
+
+    <template id="member-button-template">
+      <button class="member-button" type="button">
+        <span class="member-name"></span>
+        <span class="member-meta"></span>
+      </button>
+    </template>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
